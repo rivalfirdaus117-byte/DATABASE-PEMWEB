@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Nilai</title>
+</head>
+<body>
+    <h4>UTS Pemrograman Web 2026-1</h4>
+    <a href="lihat.php">Lihat, Cari & Edit Data Nilai</a>
+    <br><br>
+
+    <form action="proses.php" method="GET">
+        <label for="nim">NIM:</label>
+        <input type="number" name="nim" id="nim" required><br><br>
+
+        <label for="nama">Nama:</label>
+        <input type="text" name="nama" id="nama" required><br><br>
+        <hr>
+
+        <label for="absen">Absen:</label>
+        <input type="number" name="absen" id="absen" required><br><br>
+
+        <label for="Tugas">Tugas:</label>
+        <input type="number" name="Tugas" id="Tugas" required><br><br>
+
+        <label for="UTS">UTS:</label>
+        <input type="number" name="UTS" id="UTS" required><br><br>
+
+        <label for="UAS">UAS:</label>
+        <input type="number" name="UAS" id="UAS" required><br><br>
+
+        <input type="submit" value="Proses">
+        <input type="reset" value="Reset">
+    </form>
+</body>
+</html>
